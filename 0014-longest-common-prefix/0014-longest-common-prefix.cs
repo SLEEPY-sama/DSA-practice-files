@@ -14,7 +14,7 @@ public class Solution {
             }
             else {
                 return repeating_final;
-                break;
+                
             }
                     
 
